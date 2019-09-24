@@ -10,3 +10,5 @@
 * Register
 * 404Error
 
+Hidden route: /admin
+Hosts forms for adding category, goal, and tasks
