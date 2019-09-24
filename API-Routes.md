@@ -1,8 +1,9 @@
 ## API Routes
 
 ### Get routes
-* /api/category - Returns all categories
-* /api/goal/{category_id} - Return all goals matching {category_id}
+* /api/category - returns all categories
+* /api/goal - returns all goals
+* /api/goal/{category_id} - return all goals matching {category_id}
 
 ### Post routes
 * /api/category - adds a new category
