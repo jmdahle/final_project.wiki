@@ -5,6 +5,7 @@
 * /api/goal - returns all goals
 * /api/goal/{category_id} - return all goals matching {category_id}
 * /api/task - return all tasks
+* /api/task/{goal_id} - return all tasks matching {goal_id}
 
 ### Post routes
 * /api/category - adds a new category
