@@ -3,7 +3,8 @@
 ### Get routes
 * /api/category - returns all categories
 * /api/goal - returns all goals
-* /api/goal/{category_id} - return all goals matching {category_id}
+* /api/goal/{goal_id} - return the goal matching {goal_id}
+* /api/goal/cat/{category_id} - return all goals matching {category_id}
 * /api/task - return all tasks
 * /api/task/{goal_id} - return all tasks matching {goal_id}
 
