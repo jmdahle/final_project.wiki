@@ -7,6 +7,7 @@
 * /api/goal/cat/{category_id} - return all goals matching {category_id}
 * /api/task - return all tasks
 * /api/task/{goal_id} - return all tasks matching {goal_id}
+* /api/usergoal/user/{user_id} - return all goals for user matching {user_id}
 
 ### Post routes
 * /api/category - adds a new category
@@ -14,3 +15,4 @@
 * /api/task - adds new task
 * /api/user - adds a new user (register)
 * /api/user/login - logs in user
+* /api/usergoal - adds a new usergoal
