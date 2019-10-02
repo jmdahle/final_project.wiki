@@ -17,3 +17,8 @@
 * /api/user - adds a new user (register)
 * /api/user/login - logs in user
 * /api/usergoal - adds a new usergoal
+* /api/email - sends a registration email
+* /api/tasktimeline - adds a tasktimeline entry
+
+### Delete routes
+* /api/tasktimeline - removes the tasktimeline entry (and removes reference in parents - task and usergoal
