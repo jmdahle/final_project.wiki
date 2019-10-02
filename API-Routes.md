@@ -21,5 +21,8 @@
 * /api/email - sends a registration email
 * /api/tasktimeline - adds a tasktimeline entry
 
+### Put routes
+* /api/usergoal/goalpercent/{usergoal_id}/{pct} - update usergoal with the goal completion percentage
+
 ### Delete routes
 * /api/tasktimeline - removes the tasktimeline entry (and removes reference in parents - task and usergoal
