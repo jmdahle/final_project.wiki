@@ -9,6 +9,7 @@
 * /api/task/{goal_id} - return all tasks matching {goal_id}
 * /api/usergoal/user/{user_id} - return all goals for user matching {user_id}
 * /api/user/{user_id} - return user details
+* /api/tasktimeline/{task_id}/{usergoal_id} - return timeline entries for a usergoal and task, sorted by date (ascending)
 
 ### Post routes
 * /api/category - adds a new category
