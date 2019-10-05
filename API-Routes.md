@@ -20,6 +20,7 @@
 * /api/usergoal - adds a new usergoal
 * /api/email - sends a registration email
 * /api/tasktimeline - adds a tasktimeline entry
+* /api/email - sends the welcome email
 
 ### Put routes
 * /api/usergoal/goalpercent/{usergoal_id}/{pct} - update usergoal with the goal completion percentage
